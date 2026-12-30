@@ -15,7 +15,7 @@ import Header, { Brand } from "./components/Header";
 import GoalPicker from "./components/GoalPicker";
 import PerksMarquee from "./components/PerksMarquee";
 import PlanGuide from "./components/PlanGuide";
-import { profile, faqs, testimonials } from "./data/content";
+import { profile, faqs, testimonials, assetPath } from "./data/content";
 import { hasWhatsApp, track, whatsappLink } from "./contact";
 
 const steps = [
@@ -41,7 +41,7 @@ function Hero({ selection, onApply }) {
     <section className="hero">
       <img
         className="cover"
-        src={profile.heroPhoto || "/gym.webp"}
+        src={assetPath(profile.heroPhoto || "/gym.webp")}
         alt={profile.heroPhoto ? "Johnatan Bernardo" : ""}
         fetchpriority="high"
       />
@@ -107,7 +107,7 @@ function About() {
         <img
           className="portrait"
           loading="lazy"
-          src={profile.portrait}
+          src={assetPath(profile.portrait)}
           alt="Johnatan Bernardo, personal trainer"
         />
       ) : (
@@ -152,7 +152,7 @@ function Testimonials() {
           <figure key={name}>
             <blockquote>{text}</blockquote>
             <figcaption>
-              {photo && <img loading="lazy" src={photo} width="52" height="52" alt="" />}
+              {photo && <img loading="lazy" src={assetPath(photo)} width="52" height="52" alt="" />}
               {name}
             </figcaption>
           </figure>

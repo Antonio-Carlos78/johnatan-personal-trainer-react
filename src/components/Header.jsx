@@ -1,12 +1,12 @@
 import React, { useEffect, useRef, useState } from "react";
 import { scroll } from "motion";
 import { ArrowUpRight, Menu, X } from "lucide-react";
-import { testimonials } from "../data/content";
+import { testimonials, assetPath } from "../data/content";
 
 export function Brand() {
   return (
     <a className="brand" href="#inicio">
-      <img src="/jb.svg" alt="" width="42" height="42" />
+      <img src={assetPath("/jb.svg")} alt="" width="42" height="42" />
       <span>
         Johnatan Bernardo<small>Personal Trainer</small>
       </span>
